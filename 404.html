@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nearby Notices</title>
+<script>
+  // Searches, results and About live on the app: send any other address there, keeping what came after the name.
+  (function () {
+    var p = location.pathname;
+    if (p !== '/' && p !== '/privacy' && p.indexOf('/static/') !== 0) { location.replace('https://app.nearbynotices.co.uk' + p + location.search + location.hash); }
+  })();
+</script>
+<style>body{font-family:system-ui,sans-serif;background:#122528;color:#fff;margin:0;padding:3rem 1.5rem}a{color:#9fd9d4}</style>
+</head><body><p>Taking you to Nearby Notices. If nothing happens, <a href="/">open the home page</a>.</p></body></html>

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nearby Notices</title>
+<meta name="description" content="Public notices near you in plain English: road closures, planning, environment and energy, with food hygiene ratings on the map. Independent, not an official service.">
+<meta name="theme-color" content="#102326">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nearby Notices">
+<meta property="og:title" content="Nearby Notices">
+<meta property="og:description" content="Public notices near you, in plain English. Road closures, planning, environment and energy notices, with food hygiene ratings on the map.">
+<meta property="og:image" content="https://nearbynotices.co.uk/static/art/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nearby Notices: a drawn town with coloured pins for road, planning, environment and energy notices">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/static/style.css?v=80">
+<link rel="icon" href="/static/favicon.ico" sizes="any">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<link rel="preload" as="image" href="/static/art/brand-1099.webp?v=6" imagesrcset="/static/art/brand-760.webp?v=6 760w, /static/art/brand-1099.webp?v=6 1099w" imagesizes="(max-width: 60rem) 94vw, 880px">
+</head>
+<body class="home">
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Nearby Notices, home"><img class="brand-icon" src="/static/logo-header.svg" alt="" width="38" height="38"><img class="brand-word" src="/static/art/wordmark.webp?v=6" alt="" width="600" height="102"></a>
+    <nav><a href="https://app.nearbynotices.co.uk/about">About</a><a href="/privacy">Privacy</a></nav>
+  </div>
+</header>
+<div class="phase"><div class="wrap"><span class="tag-phase">Independent</span><span class="phase-text">Not an official service. Public information from government sources, made easier to read. Always check the original.</span></div></div>
+<main>
+
+<section class="brand-band">
+<div class="wrap">
+<div class="brand-stage">
+  <img class="brand-big" src="/static/art/brand-1099.webp?v=6" srcset="/static/art/brand-760.webp?v=6 760w, /static/art/brand-1099.webp?v=6 1099w" sizes="(max-width: 60rem) 94vw, 1010px"
+       alt="Nearby Notices" width="1099" height="505" fetchpriority="high" decoding="async">
+  <div class="fake-notices" aria-hidden="true">
+    <svg class="fn-wires" viewBox="0 0 100 100" preserveAspectRatio="none">
+      <polyline points="15,30 22,30 28.9,44.7" /><polyline points="15,68 26,68 34.1,47" />
+      <polyline points="85,30 72,30 65,47.8" /><polyline points="85,70 80,70 75.1,53.6" />
+    </svg>
+    <span class="fn-dot" style="left:28.9%;top:44.7%"></span><span class="fn-dot" style="left:34.1%;top:47%"></span>
+    <span class="fn-dot" style="left:65%;top:47.8%"></span><span class="fn-dot" style="left:75.1%;top:53.6%"></span>
+    <div class="fn fn-left fn-roads" style="top:30%"><p class="fn-band">Road closure<span>0.3 mi</span></p><p class="fn-title"></p><p class="fn-lines"><i style="width:92%"></i><i style="width:100%"></i><i style="width:74%"></i></p></div>
+    <div class="fn fn-left fn-planning" style="top:68%"><p class="fn-band">Planning application<span>0.5 mi</span></p><p class="fn-title"></p><p class="fn-lines"><i style="width:100%"></i><i style="width:84%"></i><i style="width:60%"></i></p></div>
+    <div class="fn fn-right fn-environment" style="top:30%"><p class="fn-band">Environmental permit<span>1.2 mi</span></p><p class="fn-title"></p><p class="fn-lines"><i style="width:88%"></i><i style="width:100%"></i><i style="width:70%"></i></p></div>
+    <div class="fn fn-right fn-energy" style="top:70%"><p class="fn-band">Wind farm consent<span>2.4 mi</span></p><p class="fn-title"></p><p class="fn-lines"><i style="width:96%"></i><i style="width:78%"></i><i style="width:90%"></i></p></div>
+  </div>
+</div>
+<div class="hero-text">
+  <h1>Find public information near you</h1>
+  <p class="lead">Road closures, parking changes, planning and environmental notices are published by councils and public bodies in legal language. Enter a postcode or a town to see every one near you, each with a simple summary and a link to the original. The map can also show food hygiene ratings, flood alerts and areas at risk of flooding.</p>
+</div>
+
+<form action="https://app.nearbynotices.co.uk/search" method="get" class="search-panel">
+  <div class="search-row">
+    <div class="form-group grow">
+      <label class="label" for="place">Postcode or town</label>
+      <p class="hint" id="place-hint">For example DY1 1HF, or Dudley</p>
+      <input class="input" id="place" name="place" type="text" required autocomplete="off" spellcheck="false" aria-describedby="place-hint" value="">
+    </div>
+    <div class="form-group">
+      <label class="label" for="distance">Within</label>
+      <p class="hint">Distance from the place</p>
+      <div class="distance">
+        <select class="select" id="distance" name="distance">
+          <option value="1" >1</option><option value="3" selected>3</option><option value="5" >5</option><option value="10" >10</option><option value="15" >15</option>
+        </select>
+        <select class="select" id="unit" name="unit" aria-label="Unit of distance">
+          <option value="mi" selected>miles</option><option value="km" >km</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="label" for="since">Published in</label>
+      <p class="hint">How far back to look</p>
+      <select class="select" id="since" name="since">
+        <option value="7" >Past week</option><option value="30" selected>Past month</option><option value="90" >Past 3 months</option><option value="365" >Past year</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <button class="button" type="submit">Search</button>
+    </div>
+  </div>
+</form>
+</div>
+</section>
+
+<div class="wrap page">
+
+<script>
+(function () {
+  var choices = {"km": [2, 5, 10, 15, 25], "mi": [1, 3, 5, 10, 15]};
+  var unit = document.getElementById('unit'), dist = document.getElementById('distance');
+  unit.addEventListener('change', function () {
+    var keep = dist.selectedIndex;
+    dist.innerHTML = '';
+    choices[unit.value].forEach(function (d) { var o = document.createElement('option'); o.value = d; o.textContent = d; dist.appendChild(o); });
+    dist.selectedIndex = Math.min(keep, dist.options.length - 1);
+  });
+})();
+</script>
+<section class="steps" aria-labelledby="steps-title">
+  <h2 id="steps-title">How it works</h2>
+  <ol class="step-grid">
+    <li class="step"><img src="/static/art/step-search.webp" alt="" width="160" height="160" loading="lazy" decoding="async"><div><span class="step-n">1</span><h3>Type a postcode or a town</h3><p>Choose how far around it to look, and how far back.</p></div></li>
+    <li class="step"><img src="/static/art/step-gather.webp" alt="" width="160" height="160" loading="lazy" decoding="async"><div><span class="step-n">2</span><h3>Every notice near it</h3><p>All the notices published in The Gazette for that area in the time you chose, on a map and in a list.</p></div></li>
+    <li class="step"><img src="/static/art/step-simplify.webp" alt="" width="160" height="160" loading="lazy" decoding="async"><div><span class="step-n">3</span><h3>A simple summary of each</h3><p>Checked against the notice sentence by sentence, with a link to the original.</p></div></li>
+  </ol>
+</section>
+<section class="covers" aria-labelledby="covers-title">
+  <h2 id="covers-title">What it covers</h2>
+  <ul class="cover-grid">
+    <li class="cover"><img src="/static/art/kind-roads.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><span class="tag tag-roads"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 15L6.5 1M13 15L9.5 1M8 3v2M8 7v2M8 11v2"/></svg>Roads and transport</span><p>Closures, parking and waiting, speed limits, one-way orders</p></div></li>
+    <li class="cover"><img src="/static/art/kind-planning.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><span class="tag tag-planning"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 14.5h12M3 14.5V6.5l5-4.5 5 4.5v8M6.5 14.5V10h3v4.5"/></svg>Planning</span><p>Applications, orders, stopping-up of roads for development</p></div></li>
+    <li class="cover"><img src="/static/art/kind-environment.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><span class="tag tag-environment"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 13C3 7 7 3 13 3C13 9 9 13 3 13ZM3 13l6-6"/></svg>Environment and water</span><p>Permits, smoke control, drainage, forestry</p></div></li>
+    <li class="cover"><img src="/static/art/kind-energy.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><span class="tag tag-energy"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M9 1.5L3.5 9h4l-1 5.5L12.5 7h-4z"/></svg>Energy</span><p>Electricity and pipeline notices</p></div></li>
+    <li class="cover cover-flood"><img src="/static/art/kind-flood.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><span class="tag tag-flood"><svg class="icon icon-waves" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M1.5 6c1.2 0 1.2-1 2.4-1s1.2 1 2.4 1 1.2-1 2.4-1 1.2 1 2.4 1 1.2-1 2.4-1M1.5 10.5c1.2 0 1.2-1 2.4-1s1.2 1 2.4 1 1.2-1 2.4-1 1.2 1 2.4 1 1.2-1 2.4-1"/></svg>Flood alerts</span><p>Flood alerts and warnings in force near the place, and the areas at risk of flooding, from the Environment Agency, SEPA and Natural Resources Wales</p></div></li>
+    <li class="cover cover-food"><img src="/static/art/kind-food.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><span class="tag tag-food"><span class="dot dot-good"></span>Food hygiene</span><p>Food Standards Agency ratings for cafes, restaurants, shops and takeaways, shown on the map</p></div></li>
+  </ul>
+  <p class="small">It does not cover notices about people (insolvency, estates, appointments), by design. Each simple summary is written by an AI model from the notice and checked against it, sentence by sentence; anything the notice does not support is left out.</p>
+</section>
+
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="disclaimer">Not affiliated with The Gazette, the Food Standards Agency, the Government or any council. This tool shows public information in plain English and does not give advice. Always check the original.</p>
+    <p class="small">Sources: public notices from The Gazette (Open Government Licence v3); food hygiene ratings from the Food Standards Agency's open data; flood alerts, warnings and flood maps from the Environment Agency, SEPA and Natural Resources Wales; place lookup from postcodes.io (ONS and Ordnance Survey open data); map from OpenStreetMap contributors. No cookies. Nothing you type is stored. Built with an AI coding assistant under the author's direction, in the author's own time.</p>
+  </div>
+</footer>
+<script>window.NN_APP = "https://app.nearbynotices.co.uk";</script>
+<script src="/static/progress.js?v=5" defer></script>
+<script src="/static/frame.js?v=1" defer></script>
+</body>
+</html>

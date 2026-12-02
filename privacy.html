@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy</title>
+<meta name="description" content="Public notices near you in plain English: road closures, planning, environment and energy, with food hygiene ratings on the map. Independent, not an official service.">
+<meta name="theme-color" content="#102326">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nearby Notices">
+<meta property="og:title" content="Privacy">
+<meta property="og:description" content="Public notices near you, in plain English. Road closures, planning, environment and energy notices, with food hygiene ratings on the map.">
+<meta property="og:image" content="https://nearbynotices.co.uk/static/art/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nearby Notices: a drawn town with coloured pins for road, planning, environment and energy notices">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/static/style.css?v=80">
+<link rel="icon" href="/static/favicon.ico" sizes="any">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+
+</head>
+<body class="">
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Nearby Notices, home"><img class="brand-icon" src="/static/logo-header.svg" alt="" width="38" height="38"><img class="brand-word" src="/static/art/wordmark.webp?v=6" alt="" width="600" height="102"></a>
+    <nav><a href="https://app.nearbynotices.co.uk/about">About</a><a href="/privacy">Privacy</a></nav>
+  </div>
+</header>
+<div class="phase"><div class="wrap"><span class="tag-phase">Independent</span><span class="phase-text">Not an official service. Public information from government sources, made easier to read. Always check the original.</span></div></div>
+<main>
+<div class="page-banner" aria-hidden="true"></div>
+<div class="wrap page">
+
+<div class="prose">
+<h1>Privacy</h1>
+<ul>
+  <li><strong>No accounts, no cookies, no tracking.</strong></li>
+  <li><strong>What you type is not stored.</strong> The postcode or town you enter is sent to postcodes.io to find a location and to The Gazette to find notices. To avoid asking The Gazette twice, the list of notices it returns is kept for up to an hour under a one-way code made from the postcode with a secret that changes every time the service restarts; the postcode itself is not written to any log, database or model trace, and the code cannot be turned back into it.</li>
+  <li><strong>Server logs keep no IP addresses.</strong> The only counters are daily totals of searches, with no identifiers, kept in a storage table in Microsoft Azure's UK South region so they survive a restart.</li>
+  <li><strong>The thumbs buttons</strong> store a count per notice. Nothing else.</li>
+  <li><strong>Food hygiene ratings</strong> are shown on the map by default (one click switches them off). They are fetched from the Food Standards Agency's open API using the location of your search point, not what you typed. They are the FSA's published ratings, reused under its terms; businesses run from a private home are left out.</li>
+  <li><strong>Flood alerts and warnings</strong> are asked for by this service, not by your browser: it sends the flood warning service of the place's nation (the Environment Agency, SEPA or Natural Resources Wales) the search point and distance, nothing else, and keeps the answer for ten minutes.</li>
+  <li><strong>Flood risk areas</strong> are off until you switch them on. Then your browser loads the shaded map pictures straight from the Environment Agency, SEPA or Natural Resources Wales for the area shown, so their servers see your IP address, as with the map tiles.</li>
+  <li><strong>The map view</strong> loads map tiles from OpenStreetMap, so when you open it your browser requests tiles from OpenStreetMap's servers for the area shown (their servers see your IP address, as with any website; see their privacy policy). The map is the default view; choose List or Grouped and no map tiles are requested. The map library (Leaflet) is served from this site, not from a third party. Pins sit at the postcodes a notice is filed under, which are part of the public notice record; your own search point is drawn by your browser from the lookup result and is not stored.</li>
+  <li><strong>The notices</strong> shown are public records published by The Gazette and reused under the Open Government Licence v3. This tool only covers categories published by public bodies and companies acting as authorities. It never fetches, stores or shows notices about private individuals (insolvency, estates, appointments and the like).</li>
+  <li><strong>The plain-English text</strong> is generated by a language model from the notice's own words, and every generated sentence is checked against the notice before it is shown; sentences that fail are removed and counted. It can still be wrong. The notice itself is the record.</li>
+  <li><strong>Contact:</strong> by the feedback buttons on each notice.</li>
+</ul>
+</div>
+
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="disclaimer">Not affiliated with The Gazette, the Food Standards Agency, the Government or any council. This tool shows public information in plain English and does not give advice. Always check the original.</p>
+    <p class="small">Sources: public notices from The Gazette (Open Government Licence v3); food hygiene ratings from the Food Standards Agency's open data; flood alerts, warnings and flood maps from the Environment Agency, SEPA and Natural Resources Wales; place lookup from postcodes.io (ONS and Ordnance Survey open data); map from OpenStreetMap contributors. No cookies. Nothing you type is stored. Built with an AI coding assistant under the author's direction, in the author's own time.</p>
+  </div>
+</footer>
+<script>window.NN_APP = "https://app.nearbynotices.co.uk";</script>
+<script src="/static/progress.js?v=5" defer></script>
+<script src="/static/frame.js?v=1" defer></script>
+</body>
+</html>
